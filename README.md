@@ -26,9 +26,9 @@
 <p align="center">
   <a href="https://automatenexuscrm.com/open-source/community">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.png" />
-      <img src="./.github/assets/banner-light.png" alt="AutomateNexus CRM: the open-source GoHighLevel alternative" />
+      <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.webp" />
+      <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.webp" />
+      <img src="./.github/assets/banner-light.webp" alt="AutomateNexus CRM: the open-source GoHighLevel alternative" />
     </picture>
   </a>
 </p>
