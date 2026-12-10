@@ -1,0 +1,56 @@
+name: Bug report
+description: Something isn't working the way it should.
+title: "[Bug]: "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. **Security problems go privately to [SECURITY.md](https://github.com/automatenexuscrm/automatenexus-crm/blob/main/SECURITY.md), not here.**
+        Please remove passwords, keys and customer data from anything you paste.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      placeholder: |
+        1. Go to …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "`APP_VERSION` in your `.env`, or Settings → About."
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: How do you run it?
+      options:
+        - Self-hosted (Community edition)
+        - Self-hosted (licensed)
+        - Hosted at automatenexuscrm.com
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Operating system, browser and Docker version
+      placeholder: Ubuntu 24.04, Chrome 131, Docker Compose 2.29
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or logs
+      description: Drag images in here. Logs are formatted automatically.
+      render: shell
