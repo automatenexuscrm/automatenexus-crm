@@ -39,7 +39,7 @@
 
 A hosted CRM rents you access to your own customers. AutomateNexus CRM hands you the keys.
 
-The **Community edition** is the whole CRM as open-source software: the same screens our hosted customers use every day, with **white-label** and **Karrie and her AI team** included. Run it on any server you choose, in any country, behind your own firewall. Your contacts, deals and conversations stay in your own database and nowhere else. No per-seat bill, ever.
+The **Community edition** is the open-source core of AutomateNexus CRM. Run it on your own servers with **white-label**, **Karrie and her AI team**. AI usage runs on your own provider key. Webinars and cold email are Cloud only. Run it on any server you choose, in any country, behind your own firewall. Your contacts, deals and conversations stay in your own database and nowhere else. No per-seat bill, ever.
 
 - <img src="./.github/assets/icons/server.svg" width="14" height="14"/> **Your servers.** One `docker compose up` on your own machine or cloud account.
 - <img src="./.github/assets/icons/shield-check.svg" width="14" height="14"/> **Your data.** It stays in your own database, with downloads in open formats and a REST API.
@@ -58,7 +58,7 @@ The **Community edition** is the whole CRM as open-source software: the same scr
 
 ### <img src="./.github/assets/icons/globe.svg" width="16" height="16"/> Hosted
 
-The fastest way to start. Pick a plan at [automatenexuscrm.com/pricing](https://automatenexuscrm.com/pricing) and have a workspace in a minute: nothing to install, always up to date, from $49 a month.
+The fastest way to start. Pick a plan at [automatenexuscrm.com/pricing](https://automatenexuscrm.com/pricing) and have a workspace in a minute: nothing to install, always up to date, from $49 a month. Webinars and cold email are Cloud only; [see Cloud plans](https://automatenexuscrm.com/pricing), starting at $49/month.
 
 ### <img src="./.github/assets/icons/server.svg" width="16" height="16"/> Self-hosted
 
@@ -82,7 +82,7 @@ Then set your address and email server in `.env`. The first start downloads the 
 
 # Everything you need
 
-Contacts and companies, deals and pipelines, inbox, calling and texting, email campaigns, calendar and booking, forms and websites, quotes and invoices, workflows, reports, the client portal, white-label, and an AI team: all in one place, all in the Community edition. These are real screens from the product, not mock-ups.
+Contacts and companies, deals and pipelines, inbox, calling and texting, email campaigns, calendar and booking, forms and websites, quotes and invoices, workflows, reports, the client portal, white-label, and an AI team: all in one place with the Community edition. Webinars and cold email are Cloud only. These are real screens from the product, not mock-ups.
 
 <table align="center">
   <tr>
@@ -132,22 +132,24 @@ Karrie and the AI team run on **your own key** from the provider you choose: Ant
 
 <br />
 
-# Community or licensed
+# Community, Self-Hosted or Cloud
 
-Start free. Add the paid features when you need them.
+Run Community for free, add a Self-Hosted licence for extra features on your servers, or let us run the CRM for you on Cloud.
 
-| | **Community** | **Self-Hosted licence** |
-|---|:---:|:---:|
-| Price | Free | [See licences](https://automatenexuscrm.com/open-source) |
-| Licence | AGPL-3.0 | Commercial |
-| The complete CRM | ✓ | ✓ |
-| White-label: your name, logo, colours and domain | ✓ | ✓ |
-| Karrie and the AI team | On your own AI key | ✓ |
-| Premium agents: AI SDR, buying signals, website visitor identification | | ✓ |
-| Single sign-on, user provisioning (SCIM), custom roles, audit log | | ✓ |
-| Reseller rights: your clients as their own organizations, on your plans | | Agency licence |
-| Updates | Every public release | Included for the licence term |
-| Support | [Community](https://www.facebook.com/groups/automatenexuscrm) | Priority |
+| | **Community** | **Licensed Self-Hosted** | **Cloud** |
+|---|:---:|:---:|:---:|
+| Price | Free | One-time purchase | [From $49/month](https://automatenexuscrm.com/pricing) |
+| Licence | AGPL-3.0 | Commercial | Hosted subscription |
+| Core CRM | Included | Included | Included |
+| White-label | Included | Included | Included |
+| Karrie and the AI team | Included; use your own AI key | Included; use your own AI key | Included; use your own AI key or buy AI credits |
+| Premium agents: AI SDR, buying signals, website visitor identification | Not included | Included | AI SDR included; check plan details for the other features |
+| SSO, SCIM, custom roles, exportable audit log | Not included | Included | Enterprise |
+| Reseller rights | Not included | Agency licence | Agency and Enterprise |
+| Webinars | Not included | Not included | Included |
+| Cold email | Not included | Not included | Included |
+| Updates | Public releases | 5 years | Managed by us |
+| Support | [Community](https://www.facebook.com/groups/automatenexuscrm) | 12 months of priority support | Varies by plan |
 
 <a href="https://automatenexuscrm.com/open-source"><img src="./.github/assets/icons/rocket.svg" width="14" height="14"/> Compare the self-hosted licences</a>
 
