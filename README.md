@@ -39,7 +39,7 @@
 
 A hosted CRM rents you access to your own customers. AutomateNexus CRM hands you the keys.
 
-The **Community edition** is the open-source core of AutomateNexus CRM. Run it on your own servers with **white-label**, **Karrie and her AI team**. AI usage runs on your own provider key. Webinars and cold email are Cloud only. Run it on any server you choose, in any country, behind your own firewall. Your contacts, deals and conversations stay in your own database and nowhere else. No per-seat bill, ever.
+The **Community edition** is the open-source core of AutomateNexus CRM. Run it on your own servers with **white-label**, **Karrie and her AI team**. AI usage runs on your own provider key. Webinars and cold email are Cloud only. Your contacts, deals and conversations stay in your own database and nowhere else. No per-seat bill, ever.
 
 - <img src="./.github/assets/icons/server.svg" width="14" height="14"/> **Your servers.** One `docker compose up` on your own machine or cloud account.
 - <img src="./.github/assets/icons/shield-check.svg" width="14" height="14"/> **Your data.** It stays in your own database, with downloads in open formats and a REST API.
