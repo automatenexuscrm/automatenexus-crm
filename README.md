@@ -11,7 +11,7 @@
   <a href="https://automatenexuscrm.com/docs"><img src="./.github/assets/icons/book-open.svg" width="12" height="12"/> Documentation</a> ·
   <a href="https://automatenexuscrm.com/roadmap"><img src="./.github/assets/icons/map.svg" width="12" height="12"/> Roadmap</a> ·
   <a href="https://automatenexuscrm.com/changelog"><img src="./.github/assets/icons/newspaper.svg" width="12" height="12"/> Changelog</a> ·
-  <a href="https://www.facebook.com/groups/automatenexuscrm"><img src="./.github/assets/icons/users.svg" width="12" height="12"/> Community</a> ·
+  <a href="https://discord.gg/Q28YKTWpGt"><img src="./.github/assets/icons/users.svg" width="12" height="12"/> Discord</a> ·
   <a href="https://automatenexuscrm.com/tour"><img src="./.github/assets/icons/rocket.svg" width="12" height="12"/> Product tour</a>
 </p>
 
@@ -19,7 +19,7 @@
   <a href="./LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-2c53f0?style=flat-square"></a>
   <a href="https://automatenexuscrm.com/open-source/community"><img alt="Edition: Community" src="https://img.shields.io/badge/edition-Community-16171c?style=flat-square"></a>
   <a href="https://automatenexuscrm.com/open-source/community"><img alt="Self-hosted with Docker" src="https://img.shields.io/badge/self--hosted-Docker%20Compose-2c53f0?style=flat-square&logo=docker&logoColor=white"></a>
-  <a href="https://www.facebook.com/groups/automatenexuscrm"><img alt="Join the community" src="https://img.shields.io/badge/community-join%20us-16171c?style=flat-square&logo=facebook&logoColor=white"></a>
+  <a href="https://discord.gg/Q28YKTWpGt"><img alt="Join the community" src="https://img.shields.io/badge/discord-join%20us-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
   <a href="https://www.youtube.com/@AutomateNexusCRM"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-@AutomateNexusCRM-16171c?style=flat-square&logo=youtube&logoColor=white"></a>
 </p>
 
@@ -50,7 +50,7 @@ The **Community edition** is the open-source core of AutomateNexus CRM. Run it o
 <br />
 
 > [!NOTE]
-> **The code opens here by December 31, 2026.** Star and watch this repository (**Watch → Custom → Releases**) to hear the moment the first release lands, and [join the community](https://www.facebook.com/groups/automatenexuscrm) to help shape what comes first.
+> **The code opens here by December 31, 2026.** Star and watch this repository (**Watch → Custom → Releases**) to hear the moment the first release lands, and [join the community](https://discord.gg/Q28YKTWpGt) to help shape what comes first.
 
 <br />
 
@@ -149,7 +149,7 @@ Run Community for free, add a Self-Hosted licence for extra features on your ser
 | Webinars | Not included | Not included | Included |
 | Cold email | Not included | Not included | Included |
 | Updates | Public releases | 5 years | Managed by us |
-| Support | [Community](https://www.facebook.com/groups/automatenexuscrm) | 12 months of priority support | Varies by plan |
+| Support | [Community](https://discord.gg/Q28YKTWpGt) | 12 months of priority support | Varies by plan |
 
 <a href="https://automatenexuscrm.com/open-source"><img src="./.github/assets/icons/rocket.svg" width="14" height="14"/> Compare the self-hosted licences</a>
 
@@ -171,7 +171,7 @@ What we'd love from you:
 
 - <img src="./.github/assets/icons/bug.svg" width="14" height="14"/> **Bug reports**: [open an issue](../../issues/new/choose) with the steps to see it.
 - <img src="./.github/assets/icons/lightbulb.svg" width="14" height="14"/> **Feature ideas**: [start a discussion](../../discussions) or add to the [public roadmap](https://automatenexuscrm.com/roadmap).
-- <img src="./.github/assets/icons/message-circle.svg" width="14" height="14"/> **Help each other** in the [community](https://www.facebook.com/groups/automatenexuscrm).
+- <img src="./.github/assets/icons/message-circle.svg" width="14" height="14"/> **Help each other** in the [community](https://discord.gg/Q28YKTWpGt).
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for the details.
 
@@ -195,7 +195,7 @@ The paid features are under a commercial licence and come with a [self-hosted li
 
 <p>
   <a href="../../stargazers"><img src="./.github/assets/icons/star.svg" width="12" height="12"/> Star the repo</a> ·
-  <a href="https://www.facebook.com/groups/automatenexuscrm"><img src="./.github/assets/icons/users.svg" width="12" height="12"/> Community group</a> ·
+  <a href="https://discord.gg/Q28YKTWpGt"><img src="./.github/assets/icons/users.svg" width="12" height="12"/> Discord</a> ·
   <a href="../../discussions"><img src="./.github/assets/icons/lightbulb.svg" width="12" height="12"/> Feature ideas</a> ·
   <a href="https://automatenexuscrm.com/changelog"><img src="./.github/assets/icons/newspaper.svg" width="12" height="12"/> Changelog</a> ·
   <a href="https://www.youtube.com/@AutomateNexusCRM"><img src="./.github/assets/icons/rocket.svg" width="12" height="12"/> YouTube</a> ·

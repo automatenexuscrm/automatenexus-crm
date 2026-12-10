@@ -6,8 +6,8 @@ contact_links:
   - name: 💬 Ask a question
     url: https://github.com/automatenexuscrm/automatenexus-crm/discussions/categories/q-a
     about: How-to questions and help from the community.
-  - name: 👥 Community group
-    url: https://www.facebook.com/groups/automatenexuscrm
+  - name: 💬 Discord community
+    url: https://discord.gg/Q28YKTWpGt
     about: Meet other people running AutomateNexus CRM.
   - name: 🔒 Report a security problem
     url: https://github.com/automatenexuscrm/automatenexus-crm/security/advisories/new

@@ -27,7 +27,7 @@ Security problems are different: please follow [SECURITY.md](./SECURITY.md) and 
 
 ## Help other people
 
-Answering questions in [Discussions](../../discussions) or the [community group](https://www.facebook.com/groups/automatenexuscrm) is one of the most valuable things you can do.
+Answering questions in [Discussions](../../discussions) or the [Discord community](https://discord.gg/Q28YKTWpGt) is one of the most valuable things you can do.
 
 ## Your own changes
 

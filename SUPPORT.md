@@ -3,7 +3,7 @@
 | You want to… | Go to |
 |---|---|
 | Learn how something works | [Documentation](https://automatenexuscrm.com/docs) |
-| Ask a question or help others | [Discussions](../../discussions) or the [community group](https://www.facebook.com/groups/automatenexuscrm) |
+| Ask a question or help others | [Discussions](../../discussions) or the [Discord community](https://discord.gg/Q28YKTWpGt) |
 | Report a bug | [Open an issue](../../issues/new/choose) |
 | Suggest a feature | [Discussions → Ideas](../../discussions/categories/ideas) or the [roadmap](https://automatenexuscrm.com/roadmap) |
 | Report a security problem | [SECURITY.md](./SECURITY.md), privately |
