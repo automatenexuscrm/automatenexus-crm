@@ -62,21 +62,7 @@ The fastest way to start. Pick a plan at [automatenexuscrm.com/pricing](https://
 
 ### <img src="./.github/assets/icons/server.svg" width="16" height="16"/> Self-hosted
 
-Everything runs on your server: the CRM, its database, sign-in, files and server functions.
-
-**You need** Docker with Docker Compose 2.24 or later (Linux, macOS, or Windows with WSL 2), and 4 CPU cores, 8 GB of memory and 30 GB of free disk.
-
-```sh
-git clone https://github.com/automatenexuscrm/automatenexus-crm.git
-cd automatenexus-crm/self-hosted
-
-cp .env.example .env
-sh supabase/utils/generate-keys.sh --update-env   # writes fresh secrets into .env
-
-docker compose up -d
-```
-
-Then set your address and email server in `.env`. The first start downloads the back end, builds the CRM and sets up the database: allow 10 to 30 minutes. The install guide in `self-hosted/docs/install.md` walks through every setting, updates and backups.
+The self-hosted install guide arrives with the first release. Star and watch this repository to hear when it lands.
 
 <br />
 
