@@ -18,7 +18,7 @@
 <p align="center">
   <a href="./LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-2c53f0?style=flat-square"></a>
   <a href="https://automatenexuscrm.com/open-source/community"><img alt="Edition: Community" src="https://img.shields.io/badge/edition-Community-16171c?style=flat-square"></a>
-  <a href="https://automatenexuscrm.com/open-source/community"><img alt="Self-hosted with Docker" src="https://img.shields.io/badge/self--hosted-Docker%20Compose-2c53f0?style=flat-square&logo=docker&logoColor=white"></a>
+  <a href="https://automatenexuscrm.com/open-source/community"><img alt="Self-hosted: coming with the first release" src="https://img.shields.io/badge/self--hosted-coming%20soon-2c53f0?style=flat-square&logo=docker&logoColor=white"></a>
   <a href="https://discord.gg/Q28YKTWpGt"><img alt="Join the community" src="https://img.shields.io/badge/discord-join%20us-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
   <a href="https://www.youtube.com/@AutomateNexusCRM"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-@AutomateNexusCRM-16171c?style=flat-square&logo=youtube&logoColor=white"></a>
 </p>
@@ -41,7 +41,7 @@ A hosted CRM rents you access to your own customers. AutomateNexus CRM hands you
 
 The **Community edition** is the open-source core of AutomateNexus CRM. Run it on your own servers with **white-label**, **Karrie and her AI team**. AI usage runs on your own provider key. Webinars and cold email are Cloud only. Your contacts, deals and conversations stay in your own database and nowhere else. No per-seat bill, ever.
 
-- <img src="./.github/assets/icons/server.svg" width="14" height="14"/> **Your servers.** One `docker compose up` on your own machine or cloud account.
+- <img src="./.github/assets/icons/server.svg" width="14" height="14"/> **Your servers.** Run it on your own machine or cloud account, from the first release.
 - <img src="./.github/assets/icons/shield-check.svg" width="14" height="14"/> **Your data.** It stays in your own database, with downloads in open formats and a REST API.
 - <img src="./.github/assets/icons/code.svg" width="14" height="14"/> **Your code.** Read every line, change what you need, and keep running it for good under AGPL-3.0.
 
