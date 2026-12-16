@@ -50,7 +50,7 @@ The **Community edition** is the open-source core of AutomateNexus CRM. It is th
 <br />
 
 > [!NOTE]
-> **The code opens here by December 31, 2026.** Star and watch this repository (**Watch → Custom → Releases**) to hear the moment the first release lands, and [join the community](https://discord.gg/Q28YKTWpGt) to help shape what comes first.
+> **The code is not public yet.** We are separating and checking the Community edition first, and are not giving a date until that is done. Star and watch this repository (**Watch → Custom → Releases**) to hear the moment the first release lands, and [join the community](https://discord.gg/Q28YKTWpGt) to help shape what comes first.
 
 <br />
 
