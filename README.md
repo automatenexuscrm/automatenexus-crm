@@ -39,7 +39,7 @@
 
 A hosted CRM rents you access to your own customers. AutomateNexus CRM hands you the keys.
 
-The **Community edition** is the open-source core of AutomateNexus CRM. It is the core CRM, to run on your own servers. White-label, Karrie and the AI agents, and the agency and reseller tools are not part of the Community edition: they come with a self-hosted licence or a Cloud plan. Webinars and cold email are Cloud only. Your contacts, deals and conversations stay in your own database and nowhere else. No per-seat bill, ever.
+The **Community edition** is the open-source core of AutomateNexus CRM. It is the core CRM, to run on your own servers, with your own logo and colours. The official build shows "Powered by AutomateNexus CRM" on customer-facing pages (booking pages, forms, sites and the client portal), with no setting to hide it. Karrie and the AI agents, the agency and reseller tools, and full white-label are not part of the Community edition: they come with a self-hosted licence or a Cloud plan. Webinars and cold email are Cloud only. Your contacts, deals and conversations stay in your own database and nowhere else. No per-seat bill, ever.
 
 - <img src="./.github/assets/icons/server.svg" width="14" height="14"/> **Your servers.** Run it on your own machine or cloud account, from the first release.
 - <img src="./.github/assets/icons/shield-check.svg" width="14" height="14"/> **Your data.** It stays in your own database, with downloads in open formats and a REST API.
@@ -68,7 +68,7 @@ The self-hosted install guide arrives with the first release. Star and watch thi
 
 # Everything you need
 
-Contacts and companies, deals and pipelines, inbox, calling and texting, email campaigns, calendar and booking, forms and websites, quotes and invoices, workflows, reports, the client portal, the API, webhooks and integrations: all in one place with the Community edition. Webinars and cold email are Cloud only. These are real screens from the product, not mock-ups.
+Contacts and companies, deals and pipelines, inbox, calling and texting, email campaigns, calendar and booking, forms and websites, quotes and invoices, workflows, reports, the client portal, your own logo and colours, the API, webhooks and integrations: all in one place with the Community edition. Webinars and cold email are Cloud only. These are real screens from the product, not mock-ups.
 
 <table align="center">
   <tr>
@@ -106,7 +106,7 @@ Run Community for free, buy a Self-Hosted licence for the full product on your s
 | Price | Free | One-time purchase | [From $49/month](https://automatenexuscrm.com/pricing) |
 | Licence | AGPL-3.0 | Commercial | Hosted subscription |
 | Core CRM | Included | Included | Included |
-| White-label | Not included | Agency licence | Included |
+| Branding | Your logo and colours, with "Powered by AutomateNexus CRM" on customer-facing pages | Full white-label with the Agency licence | Full white-label |
 | Karrie and the AI team | Not included | Included; use your own AI key | Included; use your own AI key or buy AI credits |
 | Premium agents: AI SDR, buying signals, website visitor identification | Not included | Included | AI SDR included; check plan details for the other features |
 | SSO, SCIM, custom roles, exportable audit log | Not included | Included | Enterprise |
