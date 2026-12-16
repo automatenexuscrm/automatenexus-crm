@@ -8,7 +8,7 @@ The code in this repository is open source under [AGPL-3.0](./LICENSE). Our name
 
 - Say that your software is "based on AutomateNexus CRM" or "built with AutomateNexus CRM".
 - Use the name to refer to this project accurately, for example in a review, a tutorial or a comparison.
-- Run the Community edition with your own brand on it: white-label is a feature, and you're welcome to use it.
+- Run the Community edition for your own business, and change it as the licence allows.
 
 ## Please don't
 

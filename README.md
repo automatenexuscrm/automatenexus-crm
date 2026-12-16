@@ -39,7 +39,7 @@
 
 A hosted CRM rents you access to your own customers. AutomateNexus CRM hands you the keys.
 
-The **Community edition** is the open-source core of AutomateNexus CRM. Run it on your own servers with **white-label**, **Karrie and her AI team**. AI usage runs on your own provider key. Webinars and cold email are Cloud only. Your contacts, deals and conversations stay in your own database and nowhere else. No per-seat bill, ever.
+The **Community edition** is the open-source core of AutomateNexus CRM. It is the core CRM, to run on your own servers. White-label, Karrie and the AI agents, and the agency and reseller tools are not part of the Community edition: they come with a self-hosted licence or a Cloud plan. Webinars and cold email are Cloud only. Your contacts, deals and conversations stay in your own database and nowhere else. No per-seat bill, ever.
 
 - <img src="./.github/assets/icons/server.svg" width="14" height="14"/> **Your servers.** Run it on your own machine or cloud account, from the first release.
 - <img src="./.github/assets/icons/shield-check.svg" width="14" height="14"/> **Your data.** It stays in your own database, with downloads in open formats and a REST API.
@@ -68,7 +68,7 @@ The self-hosted install guide arrives with the first release. Star and watch thi
 
 # Everything you need
 
-Contacts and companies, deals and pipelines, inbox, calling and texting, email campaigns, calendar and booking, forms and websites, quotes and invoices, workflows, reports, the client portal, white-label, and an AI team: all in one place with the Community edition. Webinars and cold email are Cloud only. These are real screens from the product, not mock-ups.
+Contacts and companies, deals and pipelines, inbox, calling and texting, email campaigns, calendar and booking, forms and websites, quotes and invoices, workflows, reports, the client portal, the API, webhooks and integrations: all in one place with the Community edition. Webinars and cold email are Cloud only. These are real screens from the product, not mock-ups.
 
 <table align="center">
   <tr>
@@ -82,22 +82,8 @@ Contacts and companies, deals and pipelines, inbox, calling and texting, email c
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <img src="./.github/assets/screens/karrie.webp" alt="Karrie, the AI co-pilot, answering in team chat" />
-      <p align="center"><b>Karrie, your AI co-pilot.</b><br/>A ranked brief every morning, answers from your own records.</p>
-    </td>
-    <td width="50%">
-      <img src="./.github/assets/screens/agents.webp" alt="The AI team" />
-      <p align="center"><b>The AI team.</b><br/>Sales, support, marketing, ops and research agents that work on a schedule.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="./.github/assets/screens/approvals.webp" alt="Approvals waiting for your yes" />
-      <p align="center"><b>They wait for your yes.</b><br/>Every email and task the agents draft comes to you first.</p>
-    </td>
-    <td width="50%">
-      <img src="./.github/assets/screens/invoices.webp" alt="Invoices with a pay link" />
+    <td colspan="2" align="center">
+      <img src="./.github/assets/screens/invoices.webp" alt="Invoices with a pay link" width="50%" />
       <p align="center"><b>Quotes and invoices with a pay link.</b><br/>Outstanding, overdue and paid at a glance.</p>
     </td>
   </tr>
@@ -106,29 +92,22 @@ Contacts and companies, deals and pipelines, inbox, calling and texting, email c
 <p align="center">
   <a href="https://automatenexuscrm.com/features"><img src="./.github/assets/icons/sparkles.svg" width="14" height="14"/> All features</a> ·
   <a href="https://automatenexuscrm.com/integrations"><img src="./.github/assets/icons/plug.svg" width="14" height="14"/> Integrations</a> ·
-  <a href="https://automatenexuscrm.com/developers"><img src="./.github/assets/icons/code.svg" width="14" height="14"/> API, webhooks and MCP</a> ·
-  <a href="https://automatenexuscrm.com/white-label"><img src="./.github/assets/icons/palette.svg" width="14" height="14"/> White-label</a>
+  <a href="https://automatenexuscrm.com/developers"><img src="./.github/assets/icons/code.svg" width="14" height="14"/> API, webhooks and MCP</a>
 </p>
-
-<br />
-
-# Your AI, your way
-
-Karrie and the AI team run on **your own key** from the provider you choose: Anthropic, OpenAI, Google or DeepSeek, or local models on your own computer. Usage is billed by your provider, never by us. By default, every agent waits for your yes before anything goes out.
 
 <br />
 
 # Community, Self-Hosted or Cloud
 
-Run Community for free, add a Self-Hosted licence for extra features on your servers, or let us run the CRM for you on Cloud.
+Run Community for free, buy a Self-Hosted licence for the full product on your servers, or let us run the CRM for you on Cloud. Licensed Self-Hosted is a separate, closed-source build under a commercial licence; its source code is not in this repository.
 
 | | **Community** | **Licensed Self-Hosted** | **Cloud** |
 |---|:---:|:---:|:---:|
 | Price | Free | One-time purchase | [From $49/month](https://automatenexuscrm.com/pricing) |
 | Licence | AGPL-3.0 | Commercial | Hosted subscription |
 | Core CRM | Included | Included | Included |
-| White-label | Included | Included | Included |
-| Karrie and the AI team | Included; use your own AI key | Included; use your own AI key | Included; use your own AI key or buy AI credits |
+| White-label | Not included | Agency licence | Included |
+| Karrie and the AI team | Not included | Included; use your own AI key | Included; use your own AI key or buy AI credits |
 | Premium agents: AI SDR, buying signals, website visitor identification | Not included | Included | AI SDR included; check plan details for the other features |
 | SSO, SCIM, custom roles, exportable audit log | Not included | Included | Enterprise |
 | Reseller rights | Not included | Agency licence | Agency and Enterprise |
@@ -137,7 +116,7 @@ Run Community for free, add a Self-Hosted licence for extra features on your ser
 | Updates | Public releases | 5 years | Managed by us |
 | Support | [Community](https://discord.gg/Q28YKTWpGt) | 12 months of priority support | Varies by plan |
 
-<a href="https://automatenexuscrm.com/open-source"><img src="./.github/assets/icons/rocket.svg" width="14" height="14"/> Compare the self-hosted licences</a>
+<a href="https://automatenexuscrm.com/self-hosted"><img src="./.github/assets/icons/rocket.svg" width="14" height="14"/> Compare the self-hosted licences</a>
 
 <br />
 
