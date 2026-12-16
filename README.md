@@ -103,7 +103,7 @@ Run Community for free, buy a Self-Hosted licence for the full product on your s
 
 | | **Community** | **Licensed Self-Hosted** | **Cloud** |
 |---|:---:|:---:|:---:|
-| Price | Free | One-time purchase | [From $49/month](https://automatenexuscrm.com/pricing) |
+| Price | Free | [See self-hosted pricing](https://automatenexuscrm.com/self-hosted) | [From $49/month](https://automatenexuscrm.com/pricing) |
 | Licence | AGPL-3.0 | Commercial | Hosted subscription |
 | Core CRM | Included | Included | Included |
 | Branding | Your logo and colours, with "Powered by AutomateNexus CRM" on customer-facing pages | Full white-label with the Agency licence | Full white-label |
@@ -113,8 +113,8 @@ Run Community for free, buy a Self-Hosted licence for the full product on your s
 | Reseller rights | Not included | Agency licence | Agency and Enterprise |
 | Webinars | Not included | Not included | Included |
 | Cold email | Not included | Not included | Included |
-| Updates | Public releases | 5 years | Managed by us |
-| Support | [Community](https://discord.gg/Q28YKTWpGt) | 12 months of priority support | Varies by plan |
+| Updates | Public releases | Included for the update period stated in your licence | Managed by us |
+| Support | [Community](https://discord.gg/Q28YKTWpGt) | As stated in your licence | Varies by plan |
 
 <a href="https://automatenexuscrm.com/self-hosted"><img src="./.github/assets/icons/rocket.svg" width="14" height="14"/> Compare the self-hosted licences</a>
 
