@@ -1,0 +1,36 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask anything about running AutomateNexus CRM on your own servers. One question per thread makes it easier for others to find the answer later.
+        **Security problems go privately to [SECURITY.md](https://github.com/automatenexuscrm/automatenexus-crm/blob/main/SECURITY.md), not here.** Found a bug? Use the [bug report](https://github.com/automatenexuscrm/automatenexus-crm/issues/new/choose) instead.
+        Please remove passwords, keys and customer data from anything you paste.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and where did you get stuck?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: How do you run it?
+      options:
+        - Self-hosted (Community edition)
+        - Self-hosted (licensed)
+        - Hosted at automatenexuscrm.com
+        - Not running it yet
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "If you are running it: `APP_VERSION` in your `.env`, or Settings → About."
+      placeholder: 1.0.0
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you have tried
+      description: Steps, settings, screenshots or logs that help someone answer.

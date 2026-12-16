@@ -1,0 +1,34 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea. Please search first: if someone has already asked for it, add a 👍 and your own use for it there.
+        Tell us the job you are trying to get done, not only the button you would like. That helps us build the right thing.
+  - type: textarea
+    id: job
+    attributes:
+      label: What are you trying to get done?
+      description: The situation and the result you want.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you handle it today?
+      description: A workaround, another tool, or not at all.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What you would like AutomateNexus CRM to do.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: How do you run it?
+      options:
+        - Self-hosted (Community edition)
+        - Self-hosted (licensed)
+        - Hosted at automatenexuscrm.com
+        - Not running it yet
